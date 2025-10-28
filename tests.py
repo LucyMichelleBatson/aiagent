@@ -18,7 +18,7 @@ def main():
     print(run_python_file(working_dir, "tests.py"))
     print(run_python_file(working_dir, "../main.py"))
     print(run_python_file(working_dir, "nonexistent.py"))
-    print(run_python_file("calculator", "lorem.txt") )
+    print(run_python_file(working_dir, "lorem.txt") )
 
 main()    
 
